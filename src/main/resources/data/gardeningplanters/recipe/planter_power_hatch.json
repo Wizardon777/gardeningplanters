@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NRN",
+    "RPR",
+    "NRN"
+  ],
+  "key": {
+    "P": "gardeningplanters:hopping_resonant_planter",
+    "R": "minecraft:redstone_block",
+    "N": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "gardeningplanters:planter_power_hatch",
+    "count": 1
+  }
+}

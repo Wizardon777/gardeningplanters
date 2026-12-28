@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_0000"
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_0001"
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_0010"
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_0011"
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_0100"
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_0101"
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_0110"
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_0111"
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_1000"
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_1001"
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_1010"
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_1011"
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_1100"
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_1101"
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "gardeningplanters:block/mega_planter_glass_1110"
+    },
+    "east=true,north=true,south=true,west=true": {
+      "model": "gardeningplanters:block/mega_planter_glass_1111"
+    }
+  }
+}

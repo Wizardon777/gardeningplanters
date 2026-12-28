@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="gardeningplanters"
+version="1.0.0"
+displayName="Gardening Planters"
+logoFile="logo.png"
+authors="Wizardon007"
+description='''
+Automated RF-powered planters across four tiers (Basic, Hardened, Reinforced, Resonant) with hopping variants, upgrades, JEI & Jade support, custom datapack recipes, and full modded crop & farmland compatibility.
+'''
+
+[[dependencies.gardeningplanters]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.130,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gardeningplanters]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gardeningplanters]]
+    modId="jei"
+    type="optional"
+    versionRange="[28.0.0,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.gardeningplanters]]
+    modId="jade"
+    type="optional"
+    versionRange="[23.0.0,)"
+    ordering="NONE"
+    side="BOTH"

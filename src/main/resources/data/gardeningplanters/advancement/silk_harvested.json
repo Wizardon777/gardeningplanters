@@ -1,0 +1,22 @@
+{
+  "parent": "gardeningplanters:silk_upgrade",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_ore"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.silk_harvested.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.silk_harvested.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "harvest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "parent": "gardeningplanters:first_upgrade",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:yield_upgrade"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.all_upgrades.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.all_upgrades.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "speed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:speed_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "yield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:yield_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "energy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:energy_upgrade"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

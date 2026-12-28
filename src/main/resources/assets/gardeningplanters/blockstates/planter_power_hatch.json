@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "formed=false": {
+      "model": "gardeningplanters:block/planter_power_hatch"
+    },
+    "formed=true": {
+      "model": "gardeningplanters:block/planter_power_hatch"
+    }
+  }
+}

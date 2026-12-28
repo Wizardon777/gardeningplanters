@@ -1,0 +1,32 @@
+{
+  "parent": "gardeningplanters:root",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:basic_planter"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.basic_planter.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.basic_planter.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "craft": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:basic_planter",
+              "gardeningplanters:hopping_basic_planter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

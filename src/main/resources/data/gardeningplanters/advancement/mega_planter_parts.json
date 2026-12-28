@@ -1,0 +1,55 @@
+{
+  "parent": "gardeningplanters:resonant_planter",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:mega_planter_base"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.mega_planter_parts.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.mega_planter_parts.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "base": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:mega_planter_base"
+            ]
+          }
+        ]
+      }
+    },
+    "output_hatch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:planter_output_hatch"
+            ]
+          }
+        ]
+      }
+    },
+    "power_hatch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:planter_power_hatch"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

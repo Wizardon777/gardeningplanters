@@ -1,0 +1,79 @@
+{
+  "parent": "gardeningplanters:all_upgrades",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:silk_upgrade"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.full_utility_upgrades.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.full_utility_upgrades.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "speed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:speed_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "yield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:yield_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "energy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:energy_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "silk": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:silk_upgrade"
+            ]
+          }
+        ]
+      }
+    },
+    "void": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:void_upgrade"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

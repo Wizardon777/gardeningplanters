@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "gardeningplanters:reinforced_planter",
+    "minecraft:hopper"
+  ],
+  "result": {
+    "id": "gardeningplanters:hopping_reinforced_planter",
+    "count": 1
+  }
+}

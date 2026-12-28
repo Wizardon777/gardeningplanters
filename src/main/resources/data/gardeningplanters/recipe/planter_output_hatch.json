@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NHN",
+    "HPH",
+    "NHN"
+  ],
+  "key": {
+    "P": "gardeningplanters:hopping_resonant_planter",
+    "H": "minecraft:hopper",
+    "N": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "gardeningplanters:planter_output_hatch",
+    "count": 1
+  }
+}

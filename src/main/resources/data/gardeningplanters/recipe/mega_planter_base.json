@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ENE",
+    "NPN",
+    "ENE"
+  ],
+  "key": {
+    "P": "gardeningplanters:hopping_resonant_planter",
+    "N": "minecraft:netherite_ingot",
+    "E": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "gardeningplanters:mega_planter_base",
+    "count": 2
+  }
+}

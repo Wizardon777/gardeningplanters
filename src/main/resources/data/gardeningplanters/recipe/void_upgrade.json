@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ORO",
+    "RLR",
+    "ORO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "R": "minecraft:redstone",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {
+    "id": "gardeningplanters:void_upgrade",
+    "count": 1
+  }
+}

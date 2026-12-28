@@ -1,0 +1,32 @@
+{
+  "parent": "gardeningplanters:reinforced_planter",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:resonant_planter"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.resonant_planter.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.resonant_planter.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "craft": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:resonant_planter",
+              "gardeningplanters:hopping_resonant_planter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

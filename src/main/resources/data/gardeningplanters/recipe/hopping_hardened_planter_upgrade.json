@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "IPI",
+    "IRI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "M": "minecraft:gold_ingot",
+    "I": "minecraft:dark_oak_planks",
+    "P": "gardeningplanters:hopping_basic_planter",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "gardeningplanters:hopping_hardened_planter",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GBG",
+    "BEB",
+    "GBG"
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "B": "minecraft:bone_meal",
+    "E": "minecraft:emerald"
+  },
+  "result": {
+    "id": "gardeningplanters:yield_upgrade",
+    "count": 1
+  }
+}

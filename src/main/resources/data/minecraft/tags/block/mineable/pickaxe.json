@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "gardeningplanters:basic_planter",
+    "gardeningplanters:hopping_basic_planter",
+    "gardeningplanters:hardened_planter",
+    "gardeningplanters:hopping_hardened_planter",
+    "gardeningplanters:reinforced_planter",
+    "gardeningplanters:hopping_reinforced_planter",
+    "gardeningplanters:resonant_planter",
+    "gardeningplanters:hopping_resonant_planter"
+  ]
+}

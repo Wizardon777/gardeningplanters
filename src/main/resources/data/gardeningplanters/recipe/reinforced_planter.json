@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "IPI",
+    "IRI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "M": "minecraft:diamond",
+    "I": "minecraft:crimson_planks",
+    "P": "gardeningplanters:hardened_planter",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "gardeningplanters:reinforced_planter",
+    "count": 1
+  }
+}

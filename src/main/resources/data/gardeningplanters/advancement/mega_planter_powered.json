@@ -1,0 +1,22 @@
+{
+  "parent": "gardeningplanters:mega_planter_formed",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:planter_power_hatch"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.mega_planter_powered.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.mega_planter_powered.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "powered": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_ingot"
+            ]
+          }
+        ]
+      }
+    },
+    "has_redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:redstone"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "gardeningplanters:basic_planter"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_iron",
+      "has_redstone",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "gardeningplanters:basic_planter",
+      "gardeningplanters:hopping_basic_planter",
+      "gardeningplanters:hardened_planter",
+      "gardeningplanters:hopping_hardened_planter",
+      "gardeningplanters:hopping_hardened_planter_upgrade",
+      "gardeningplanters:reinforced_planter",
+      "gardeningplanters:hopping_reinforced_planter",
+      "gardeningplanters:hopping_reinforced_planter_upgrade",
+      "gardeningplanters:resonant_planter",
+      "gardeningplanters:hopping_resonant_planter",
+      "gardeningplanters:hopping_resonant_planter_upgrade",
+      "gardeningplanters:speed_upgrade",
+      "gardeningplanters:yield_upgrade",
+      "gardeningplanters:energy_upgrade"
+    ]
+  }
+}

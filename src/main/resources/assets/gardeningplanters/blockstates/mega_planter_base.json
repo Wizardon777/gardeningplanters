@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "formed=false": {
+      "model": "gardeningplanters:block/mega_planter_base"
+    },
+    "formed=true": {
+      "model": "gardeningplanters:block/mega_planter_base_formed"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:basic_planter"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.root.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.root.desc"
+    },
+    "background": "minecraft:block/oak_planks",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_mats": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_ingot",
+              "minecraft:redstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "gardeningplanters:basic_planter",
+  "display": {
+    "icon": {
+      "id": "gardeningplanters:hardened_planter"
+    },
+    "title": {
+      "translate": "advancement.gardeningplanters.hardened_planter.title"
+    },
+    "description": {
+      "translate": "advancement.gardeningplanters.hardened_planter.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "craft": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gardeningplanters:hardened_planter",
+              "gardeningplanters:hopping_hardened_planter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

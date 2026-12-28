@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "FBF",
+    "SFS"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "F": "minecraft:feather",
+    "B": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "minecraft:enchanted_book",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:silk_touch": 1
+        }
+      },
+      "strict": false
+    }
+  },
+  "result": {
+    "id": "gardeningplanters:silk_upgrade",
+    "count": 1
+  }
+}

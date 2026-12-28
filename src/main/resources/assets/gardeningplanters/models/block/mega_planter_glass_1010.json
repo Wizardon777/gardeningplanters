@@ -1,0 +1,66 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "minecraft:block/glass",
+    "up": "gardeningplanters:block/mega_glass_5",
+    "down": "gardeningplanters:block/mega_glass_5",
+    "north": "gardeningplanters:block/mega_glass_0",
+    "south": "gardeningplanters:block/mega_glass_0",
+    "east": "gardeningplanters:block/mega_glass_10",
+    "west": "gardeningplanters:block/mega_glass_10"
+  },
+  "elements": [
+    {
+      "from": [
+        0.5,
+        0,
+        0
+      ],
+      "to": [
+        15.5,
+        15.5,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0.5,
+            0,
+            15.5,
+            16
+          ],
+          "texture": "#up"
+        },
+        "down": {
+          "uv": [
+            0.5,
+            0,
+            15.5,
+            16
+          ],
+          "texture": "#down",
+          "cullface": "down"
+        },
+        "east": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            16
+          ],
+          "texture": "#east"
+        },
+        "west": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            16
+          ],
+          "texture": "#west"
+        }
+      }
+    }
+  ]
+}

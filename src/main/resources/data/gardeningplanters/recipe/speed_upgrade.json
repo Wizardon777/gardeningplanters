@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "SGS",
+    "RSR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "minecraft:sugar",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "gardeningplanters:speed_upgrade",
+    "count": 1
+  }
+}

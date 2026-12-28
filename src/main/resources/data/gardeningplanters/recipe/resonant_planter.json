@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "IPI",
+    "IRI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "M": "minecraft:emerald",
+    "I": "minecraft:warped_planks",
+    "P": "gardeningplanters:reinforced_planter",
+    "R": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "gardeningplanters:resonant_planter",
+    "count": 1
+  }
+}

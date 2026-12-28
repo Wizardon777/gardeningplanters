@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "gardeningplanters:block/mega_planter_interior",
+    "bottom": "gardeningplanters:block/mega_planter_interior",
+    "side": "gardeningplanters:block/mega_planter_interior"
+  }
+}
