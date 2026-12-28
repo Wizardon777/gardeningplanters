@@ -1,5 +1,11 @@
 # Gardening Planters
 
+![Minecraft](https://shields.io)
+![NeoForge](https://shields.io)
+![License](https://shields.io)
+[![CurseForge](https://shields.io)](https://curseforge.com)
+[![GitHub Release](https://shields.io)](https://github.com)
+
 **Gardening Planters** adds compact, RF-powered automated farming planters for **Minecraft 26.1.2 (NeoForge)**. Grow vanilla and modded crops, trees, flowers, fungi, aquatic plants, and custom datapack recipes inside a single block!
 
 ![Gardening Planters](https://forgecdn.net)
